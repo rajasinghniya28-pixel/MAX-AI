@@ -38,7 +38,7 @@ jobs:
           java-version: '21'
 
       - name: Set up Android SDK
-        uses: uses: android-actions/setup-android@v4
+        uses: android-actions/setup-android@v4
 
       - name: Check MAX server URL
         env:
